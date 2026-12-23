@@ -5,7 +5,7 @@ Thanks for wanting to grow the POND. You don't need a doctorate, a server farm, 
 ## Join the community
 - Say hello on [Discord](https://discord.gg/kNvtcjPmJ7) and introduce yourself and what you build.
 - Come to the [PONDcast](https://www.pond.is/p/pondcast-weekly-meeting-for-the-pond), our weekly meeting, Thursdays at 6:30 PM PT on Discord.
-- Share projects and ideas on [r/PONDAI](https://www.reddit.com/r/PONDAI/).
+- Watch POND videos on the [POND Foundation YouTube playlist](https://www.youtube.com/playlist?list=PLar7rpaoPy6g).
 - Questions about the Foundation: [foundation@pond.is](mailto:foundation@pond.is).
 
 ## Suggest a project for awesome-pond
